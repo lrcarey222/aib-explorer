@@ -1,0 +1,2 @@
+function e(e,t){let n=URL.createObjectURL(e),r=document.createElement(`a`);r.href=n,r.download=t,r.rel=`noopener`,document.body.appendChild(r),r.click(),r.remove(),setTimeout(()=>URL.revokeObjectURL(n),1e3)}function t(t,n,r=`text/csv;charset=utf-8`){e(new Blob([t],{type:r}),n)}function n(e){return e.toLowerCase().replace(/[^a-z0-9]+/g,`-`).replace(/^-|-$/g,``)||`table`}export{t as n,n as r,e as t};
+//# sourceMappingURL=download-H2Jrk7JF.js.map

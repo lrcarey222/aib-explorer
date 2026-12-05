@@ -1,0 +1,2 @@
+import{n as e,r as t}from"./scale-DIM6daEL.js";function n(e,n){let r=e.color(n),i=e.step(n),a=e.side(n);return!r||i===null||a===null?null:{bg:r,fg:t(r),step:i,side:a}}function r(t,n){return e(t,n)}function i(e,t,n=`tiles`){return e?e===`median`?`at the median of the ${t} ${n} shown`:`${e} the median of the ${t} ${n} shown`:``}export{r as n,n as r,i as t};
+//# sourceMappingURL=contrast-BT8t3NME.js.map

@@ -1,0 +1,2 @@
+import{Bt as e,Cr as t,Gt as n,Zt as r,vr as i,xr as a}from"./index-B3jqGJHg.js";import{a as o,u as s}from"./EngineProvider-CPK8hisw.js";var c=t(a(),1);function l(){let t=i(),a=o(),{scenario:l,view:u}=s();return(0,c.useCallback)((i,o)=>{let s=o?r(l,{...e,show:u.show,tech:u.tech,stage:u.stage,...o},a.urlCtx):n(l,u,a.urlCtx);t({pathname:i,search:s})},[t,l,u,a.urlCtx])}export{l as t};
+//# sourceMappingURL=nav-BBmYaMGR.js.map
