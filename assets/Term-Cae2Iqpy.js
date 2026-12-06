@@ -1,0 +1,2 @@
+import{i as e,t}from"./InfoTip-BukbrgM1.js";import{Sn as n}from"./index-DQUsCKxn.js";var r=n();function i({id:n,plain:i,children:a,className:o}){let{byId:s}=e(),c=s.get(n),l=a??c?.term??n;return i||!c?(0,r.jsx)(`span`,{className:o,children:l}):(0,r.jsxs)(`span`,{className:`whitespace-nowrap ${o??``}`,children:[(0,r.jsx)(`span`,{className:`whitespace-normal`,children:l}),`\xA0`,(0,r.jsx)(t,{id:n,term:typeof l==`string`?l:c.term})]})}export{i as t};
+//# sourceMappingURL=Term-Cae2Iqpy.js.map
