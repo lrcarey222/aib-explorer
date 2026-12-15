@@ -1,0 +1,2 @@
+import"./index-CLP1bj6G.js";import"./contract-C5iuhWce.js";import"./contract-BU-C6_fA.js";function e(e){return e.posture===`secure`?`secure`:e.posture===`not_assessed`?`not_assessed`:e.posture===`compete`?e.mode:e.posture===`deploy`?e.deployMode:null}export{e as t};
+//# sourceMappingURL=choiceRule-DM12zePj.js.map
