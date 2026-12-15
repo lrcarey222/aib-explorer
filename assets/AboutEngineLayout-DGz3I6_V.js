@@ -1,0 +1,2 @@
+import{Dn as e,Sr as t,vt as n,xr as r}from"./index-CxP3zfeC.js";import{t as i}from"./AppShell-DeIRPJXm.js";import{n as a}from"./EngineScope-ks6zqrmc.js";import{t as o}from"./PerspectiveLine-DQS0wZRX.js";var s=e();function c(){let e=t();return(0,s.jsxs)(a,{children:[(0,s.jsx)(o,{}),(0,s.jsx)(i,{}),(0,s.jsx)(`div`,{className:`mx-auto w-full min-w-0 max-w-7xl flex-1 px-4 py-8 sm:px-6 lg:px-8 lg:py-10`,children:(0,s.jsx)(n,{resetKey:e.pathname,children:(0,s.jsx)(r,{})})})]})}export{c as default};
+//# sourceMappingURL=AboutEngineLayout-DGz3I6_V.js.map
