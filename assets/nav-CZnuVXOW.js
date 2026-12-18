@@ -1,0 +1,2 @@
+import{Cr as e,Er as t,Gt as n,Or as r,Xt as i,nn as a}from"./index-BErohtAe.js";import{a as o,u as s}from"./EngineProvider-CE5PF910.js";var c=r(t(),1);function l(){let t=e(),r=o(),{scenario:l,view:u}=s();return(0,c.useCallback)((e,o)=>{let s=o?a(l,{...n,show:u.show,tech:u.tech,stage:u.stage,...o},r.urlCtx):i(l,u,r.urlCtx);t({pathname:e,search:s})},[t,l,u,r.urlCtx])}export{l as t};
+//# sourceMappingURL=nav-CZnuVXOW.js.map

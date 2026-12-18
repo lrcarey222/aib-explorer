@@ -1,2 +1,0 @@
-import{strToU8 as e,zipSync as t}from"./browser-DtDcfbpe.js";function n(n){let r={};for(let[t,i]of Object.entries(n))r[t]=e(i);return t(r,{level:6})}export{n as zipTexts};
-//# sourceMappingURL=zip-WbM9lWv0.js.map
